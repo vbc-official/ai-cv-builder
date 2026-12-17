@@ -1,4 +1,4 @@
-# Templates & Worked Example — AI CV Builder
+# Templates & Worked Example - AI CV Builder
 
 ## Template 1: Khung CV chuẩn ATS 1 cột (Copy-Ready)
 
@@ -8,7 +8,7 @@
 [Thành phố, Quốc gia] | [Email chuyên nghiệp] | [Số điện thoại] | [LinkedIn / Portfolio URL]
 
 ## PROFESSIONAL SUMMARY
-[Chức danh] với [X] năm kinh nghiệm trong [Lĩnh vực cốt lõi]. Thành thạo [2–3 kỹ năng khớp JD nhất], từng giúp [tổ chức trước] đạt [1 thành tích định lượng nổi bật nhất].
+[Chức danh] với [X] năm kinh nghiệm trong [Lĩnh vực cốt lõi]. Thành thạo [2-3 kỹ năng khớp JD nhất], từng giúp [tổ chức trước] đạt [1 thành tích định lượng nổi bật nhất].
 
 ## CORE SKILLS
 - **Chuyên môn:** [Skill 1], [Skill 2], [Skill 3], [Skill 4]
@@ -16,12 +16,12 @@
 - **Ngôn ngữ / Chứng chỉ:** [Chứng chỉ], [Ngoại ngữ + Mức độ]
 
 ## WORK EXPERIENCE
-### [Chức danh] — [Tên công ty] | *[MM/YYYY – MM/YYYY]*
+### [Chức danh] - [Tên công ty] | *[MM/YYYY - MM/YYYY]*
 - [Động từ hành động] + [Thành tích X] + [Đo lường Y] + [Bằng cách làm Z].
 - [Động từ hành động] + [Thành tích X] + [Đo lường Y] + [Bằng cách làm Z].
 
 ## EDUCATION
-### [Bằng cấp & Chuyên ngành] — [Tên trường] | *[YYYY – YYYY]*
+### [Bằng cấp & Chuyên ngành] - [Tên trường] | *[YYYY - YYYY]*
 ```
 
 ## Template 2: Bảng Rubric chấm điểm Mock Interview & Kịch bản Lương
@@ -32,7 +32,7 @@
 | [Câu hỏi hành vi STAR] | Tư duy giải quyết vấn đề & trách nhiệm | Nêu đủ Tình huống - Hành động - Kết quả | Có số liệu đo lường rõ ràng & bài học rút ra |
 
 **Mẫu câu trả lời khi bị hỏi mức lương quá sớm:**
-> "Hiện tại em ưu tiên tìm hiểu kỹ phạm vi trách nhiệm và kỳ vọng của vị trí này. Dựa trên kinh nghiệm [X] năm và mặt bằng thị trường cho vai trò [Chức danh], khoảng thu nhập em hướng tới là [A – B triệu VND gross], và em sẵn sàng trao đổi linh hoạt theo gói phúc lợi tổng thể của công ty."
+> "Hiện tại em ưu tiên tìm hiểu kỹ phạm vi trách nhiệm và kỳ vọng của vị trí này. Dựa trên kinh nghiệm [X] năm và mặt bằng thị trường cho vai trò [Chức danh], khoảng thu nhập em hướng tới là [A - B triệu VND gross], và em sẵn sàng trao đổi linh hoạt theo gói phúc lợi tổng thể của công ty."
 ```
 
 ---
@@ -58,7 +58,7 @@
 > - **Đo lường & Tối ưu:** Google Analytics 4 (GA4), Meta Pixel, A/B Testing, Tracking UTM
 >
 > ## KINH NGHIỆM LÀM VIỆC
-> ### Performance Marketing Specialist — Công ty ABC | *03/2024 – Hiện tại*
+> ### Performance Marketing Specialist - Công ty ABC | *03/2024 - Hiện tại*
 > - **Tăng ROAS từ 2.4 lên 3.6 (+50%)** trong 4 tháng bằng cách tái cấu trúc nhóm đối tượng Meta Ads và triển khai A/B test 12 mẫu creative mỗi tuần cùng đội Design.
 > - **Giảm 22% chi phí mỗi khách hàng tiềm năng (CPL)** trên Google Search nhờ lọc từ khóa phủ định định kỳ và đồng bộ dữ liệu chuyển đổi qua GA4.
 

@@ -1,6 +1,6 @@
-# AI CV Builder (`AI-10`)
+# AI CV Builder
 
-> **Soạn CV theo vị trí và luyện phỏng vấn.** — Dành cho **Người tìm việc** | Phân nhóm: **Tiềm năng** | Danh mục: `Popular, Writing, Documents`
+> **Soạn CV theo vị trí và luyện phỏng vấn.** - Dành cho **Người tìm việc** | Phân nhóm: **Tiềm năng** | Danh mục: `Popular, Writing, Documents`
 
 Soạn CV theo vị trí và luyện phỏng vấn.
 
@@ -15,16 +15,12 @@ Soạn CV theo vị trí và luyện phỏng vấn.
 
 ## Quy trình thực hiện (Workflow)
 
-1. **Giải mã JD & Trích xuất từ khóa ATS (JD Keyword Mapping)**
-2. **Chọn bố cục CV chuẩn ATS & Quy chuẩn thị trường**
-3. **Nâng cấp mô tả kinh nghiệm theo STAR / Google XYZ**
-4. **Thiết kế bộ câu hỏi Mock Interview & Rubric chấm điểm**
-5. **Chuẩn bị kịch bản đàm phán lương (Salary Negotiation)**
+1. Đối chiếu nhanh quy chuẩn CV Việt Nam vs. Global
 
 ## Tài liệu bên trong
 
-- [skills/ai-cv-builder/SKILL.md](./skills/ai-cv-builder/SKILL.md) — Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-cv-builder/references/templates.md](./skills/ai-cv-builder/references/templates.md) — Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-cv-builder/SKILL.md](./skills/ai-cv-builder/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
+- [skills/ai-cv-builder/references/templates.md](./skills/ai-cv-builder/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
 
 ---
 
@@ -46,5 +42,5 @@ Chép thư mục `skills/ai-cv-builder/` vào thư mục skills tương ứng (`
 
 ## Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** — Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
 Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
