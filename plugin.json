@@ -1,0 +1,18 @@
+{
+  "name": "ai-cv-builder",
+  "displayName": "AI CV Builder (AI-10) — Soạn CV theo vị trí và luyện phỏng vấn",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-cv-builder",
+  "homepage": "https://github.com/vbc-official/ai-cv-builder",
+  "description": "Soạn CV theo vị trí và luyện phỏng vấn. Dành cho Người tìm việc.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Viết mới hoặc chỉnh sửa CV dựa trên kinh nghiệm thô và một JD cụ thể",
+    "Tối ưu CV để tăng tỷ lệ khớp từ khóa ATS (Applicant Tracking System) mà vẫn tự nhiên với nhà tuyển dụng",
+    "Viết lại các đầu việc mô tả chung chung thành gạch đầu dòng thành tích theo công thức STAR hoặc Google XYZ"
+  ]
+}
