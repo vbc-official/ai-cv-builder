@@ -16,6 +16,8 @@ metadata:
 
 # AI CV Builder
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Skill đồng hành cùng ứng viên từ lúc phân tích Job Description (JD), chuẩn hóa CV vượt qua hệ thống lọc hồ sơ tự động (ATS), đến luyện trả lời phỏng vấn và đàm phán mức lương. Hỗ trợ cả chuẩn CV thị trường Việt Nam và chuẩn quốc tế (US/EU/Global).
 
 ## Khi nào kích hoạt (When to Use)

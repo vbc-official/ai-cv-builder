@@ -1,46 +1,47 @@
 # AI CV Builder
 
-> **Soạn CV theo vị trí và luyện phỏng vấn.** - Dành cho **Người tìm việc** | Phân nhóm: **Tiềm năng** | Danh mục: `Popular, Writing, Documents`
+> **EN:** Write tailored CVs and practice job interviews | **VI:** Soạn CV theo vị trí và luyện phỏng vấn
+> **Target Users / Đối tượng:** Job Seekers / Người tìm việc | **Group:** Tiềm năng | **Categories:** `Popular, Writing, Documents`
 
-Soạn CV theo vị trí và luyện phỏng vấn.
+Write tailored CVs and practice job interviews. Soạn CV theo vị trí và luyện phỏng vấn.
 
 ---
 
-## Khi nào sử dụng (When to Use)
+## When to Use / Khi nào sử dụng
 
 - Viết mới hoặc chỉnh sửa CV dựa trên kinh nghiệm thô và một JD cụ thể.
 - Tối ưu CV để tăng tỷ lệ khớp từ khóa **ATS** (Applicant Tracking System) mà vẫn tự nhiên với nhà tuyển dụng.
 - Viết lại các đầu việc mô tả chung chung thành gạch đầu dòng thành tích theo công thức **STAR** hoặc **Google XYZ**.
 - Chuẩn bị bộ câu hỏi phỏng vấn giả định (Mock Interview) theo đúng vị trí, kèm rubric đánh giá câu trả lời và kịch bản thương lượng lương (Salary Negotiation).
 
-## Quy trình thực hiện (Workflow)
+## Workflow / Quy trình thực hiện
 
 1. Đối chiếu nhanh quy chuẩn CV Việt Nam vs. Global
 
-## Tài liệu bên trong
+## Inside This Skill / Tài liệu bên trong
 
-- [skills/ai-cv-builder/SKILL.md](./skills/ai-cv-builder/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-cv-builder/references/templates.md](./skills/ai-cv-builder/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-cv-builder/SKILL.md](./skills/ai-cv-builder/SKILL.md) - Operating manual, Smart Defaults, output blueprint, and validation checklist.
+- [skills/ai-cv-builder/references/templates.md](./skills/ai-cv-builder/references/templates.md) - Copy-ready English & Vietnamese templates and worked examples.
 
 ---
 
-## Cài đặt (Installation)
+## Installation / Cài đặt
 
 ```bash
 git clone https://github.com/vbc-official/ai-cv-builder.git
 ```
 
-### Antigravity (dạng Plugin)
-Chép thư mục `ai-cv-builder/` vào:
+### Antigravity (Plugin)
+Copy `ai-cv-builder/` into your plugins directory / Chép thư mục `ai-cv-builder/` vào:
 - **Windows:** `%USERPROFILE%\.gemini\config\plugins\ai-cv-builder\`
 - **macOS / Linux:** `~/.gemini/config/plugins/ai-cv-builder/`
 
-### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (dạng Skill độc lập)
-Chép thư mục `skills/ai-cv-builder/` vào thư mục skills tương ứng (`~/.gemini/config/skills/`, `~/.claude/skills/`, hoặc `.agents/skills/` trong dự án).
+### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (Standalone Skill)
+Copy `skills/ai-cv-builder/` into `~/.gemini/config/skills/`, `~/.claude/skills/`, or `.agents/skills/` in your project.
 
 ---
 
-## Giấy phép
+## License / Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
-Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
+Released under the **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (VBC).
+Part of [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
