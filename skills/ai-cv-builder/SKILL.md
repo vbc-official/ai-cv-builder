@@ -1,7 +1,7 @@
 ---
 name: ai-cv-builder
 description: >-
-  Use when applying AI CV Builder: Soạn và tối ưu CV chuẩn ATS theo mô tả công việc (JD), viết thành tích theo công thức STAR/XYZ và luyện phỏng vấn kèm rubric chấm điểm & đàm phán lương.
+  Use when you need to write tailored CVs and practice job interviews | Kích hoạt khi cần soạn CV theo vị trí và luyện phỏng vấn.
 ---
 
 # AI CV Builder

@@ -51,6 +51,14 @@ Copy `skills/ai-cv-builder/` into `~/.gemini/config/skills/`, `~/.claude/skills/
 - *"Tối ưu CV để tăng tỷ lệ khớp từ khóa ATS (Applicant Tracking System) mà vẫn tự nhiên với nhà tuyển dụng"*
 - *"Viết lại các đầu việc mô tả chung chung thành gạch đầu dòng thành tích theo công thức STAR hoặc Google XYZ"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Write tailored CVs and practice job interviews
+- **Target Audience:** Job Seekers
+- **Operating Manual:** See [skills/ai-cv-builder/SKILL.md](./skills/ai-cv-builder/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-cv-builder to write tailored CVs and practice job interviews."*
+
 ---
 
 ## License / Giấy phép
