@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-cv-builder",
-  "homepage": "https://github.com/vbc-official/ai-cv-builder",
+  "homepage": "https://github.com/vbc-official",
   "description": "Write tailored CVs and practice job interviews. Soạn CV theo vị trí và luyện phỏng vấn. Target: Job Seekers / Người tìm việc.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [

@@ -1,17 +1,7 @@
 ---
 name: ai-cv-builder
-description: Soạn và tối ưu CV chuẩn ATS theo mô tả công việc (JD), viết thành tích theo công thức STAR/XYZ và luyện phỏng vấn kèm rubric chấm điểm & đàm phán lương.
-metadata:
-  code: AI-10
-  title: "AI CV Builder"
-  group: "Tiềm năng"
-  priority: null
-  target_users: "Người tìm việc"
-  menu_categories:
-    - "Popular"
-    - "Writing"
-    - "Documents"
-  version: "1.0.0"
+description: >-
+  Use when applying AI CV Builder: Soạn và tối ưu CV chuẩn ATS theo mô tả công việc (JD), viết thành tích theo công thức STAR/XYZ và luyện phỏng vấn kèm rubric chấm điểm & đàm phán lương.
 ---
 
 # AI CV Builder
